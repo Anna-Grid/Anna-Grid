@@ -64,11 +64,11 @@ Backed by 10+ years of engineering experience in complex system design (Dipl.-In
     <td><b>2. Conversion & Event Metrics</b><br><img src="https://raw.githubusercontent.com/Anna-Grid/assets/main/onboarding_2.png" width="400"></td>
   </tr>
   <tr>
-    <td><b>3. Acquisition & Traffic Heatmap</b><br><img src="https://raw.githubusercontent.com/Anna-Grid/assets/main/traffic.png" width="400"></td>
-    <td><b>4. Purchase & Checkout Flow</b><br><img src="https://raw.githubusercontent.com/Anna-Grid/assets/main/purchase.png" width="400"></td>
+    <td><b>3. Acquisition & Traffic Heatmap</b><br><img src="https://raw.githubusercontent.com/Anna-Grid/assets/main/onboarding_3.png" width="400"></td>
+    <td><b>4. Purchase & Checkout Flow</b><br><img src="https://raw.githubusercontent.com/Anna-Grid/assets/main/onboarding_4.png" width="400"></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><b>5. Retention & LTV Analysis</b><br><img src="https://raw.githubusercontent.com/Anna-Grid/assets/main/retention.png" width="800"></td>
+    <td colspan="2" align="center"><b>5. Retention & LTV Analysis</b><br><img src="https://raw.githubusercontent.com/Anna-Grid/assets/main/onboarding_5.png" width="800"></td>
   </tr>
 </table>
 
