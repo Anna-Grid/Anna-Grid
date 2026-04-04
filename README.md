@@ -17,7 +17,7 @@ Backed by 10+ years of engineering experience in complex system design (Dipl.-In
 
 ---
 
-#### 🚀 Featured Projects
+#### Featured Projects
 
 **1. ThecoreGrid.dev | AI-Driven Tech Media Hub & Automated Data Pipeline**
 * *Role:* Founder & Sole Developer
