@@ -46,6 +46,21 @@ Backed by 10+ years of engineering experience in complex system design (Dipl.-In
 * **→ Reduced error analysis time by ~50%.**
 * ➡️ **[View the 404-Error Analysis Tool](https://github.com/Anna-Grid/404_error_analysis_tool)**
 
+**5. Investor Relations & Executive Dashboard (Looker Studio / BI)**
+* *Context:* B2B SaaS / E-Commerce Analytics
+* *Highlights:* Designed and developed a comprehensive executive dashboard for investor reporting. Translated complex raw data (CAC, LTV, Churn, Engagement metrics) into interactive, actionable visual narratives.
+* **→ Enabled data-driven decision-making for C-level executives by aggregating multi-source marketing and financial data.**
+* *(Note: Screenshots contain sanitized/mocked data to comply with NDA)*
+
+<details>
+<summary><b>👀 Click to expand: Dashboard Preview</b></summary>
+<br>
+
+<img src="assets/dashboard_1.png" width="800">
+<img src="assets/dashboard_2.png" width="800">
+
+</details>
+
 ---
 
 #### 📫 Let's Connect
