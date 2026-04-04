@@ -46,7 +46,7 @@ Aggregated and cleaned datasets for a regional tourism platform and prepared str
 
 **4. Automated 404 Error Analysis Tool (SEO / GSC)**
 *Context:* E-Commerce Platform (~15k products)
-*Stack:* Python (Pandas, NumPy), Google Search Console API
+*Stack:* Python, Pandas, NumPy, BeautifulSoup, Cloudscraper
 *Highlights:*
 Developed a data analysis tool to identify root causes of 404 errors at scale using Google Search Console data.
 
