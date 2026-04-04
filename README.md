@@ -54,7 +54,7 @@ The tool enriches URLs with multiple validation layers (HTTP status, sitemap pre
 
 → Reduced error analysis time by ~70% and enabled systematic identification of SEO-related data inconsistencies.
 
-➡️ (optional: link to repo)
+➡️ **[View the 404-Error Analysis Tool](https://github.com/Anna-Grid/404_error_analysis_tool)**
 
 #### 📫 Let's Connect
 * **LinkedIn:** [Anna Grid](https://www.linkedin.com/in/anna-grid) *(Insert your actual link here)*
