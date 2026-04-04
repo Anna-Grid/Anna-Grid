@@ -55,12 +55,22 @@ Backed by 10+ years of engineering experience in complex system design (Dipl.-In
 * *(Note: Screenshots display sanitized mock data to comply with NDA)*
 
 <details>
-<summary><b>👀 Click to expand: BI Dashboard Preview</b></summary>
+<summary><b>👀 Click to expand: BI Dashboard Preview (Sanitized)</b></summary>
 <br>
 
-<img src="assets/dashboard_onboarding.png" width="800">
-<img src="assets/dashboard_retention.png" width="800">
-<img src="assets/dashboard_ltv.png" width="800">
+<table>
+  <tr>
+    <td><b>1. Onboarding & Search Funnel</b><br><img src="assets/onboarding_1.png" width="400"></td>
+    <td><b>2. Conversion & Event Metrics</b><br><img src="assets/onboarding_2.png" width="400"></td>
+  </tr>
+  <tr>
+    <td><b>3. Acquisition & Traffic Heatmap</b><br><img src="assets/traffic.png" width="400"></td>
+    <td><b>4. Purchase & Checkout Flow</b><br><img src="assets/purchase.png" width="400"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>5. Retention & LTV Analysis</b><br><img src="assets/retention.png" width="800"></td>
+  </tr>
+</table>
 
 </details>
 
