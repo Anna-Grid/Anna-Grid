@@ -26,7 +26,7 @@ My philosophy: Bridging classic system design with modern Data Engineering to bu
 **2. Centralized Marketing Data Warehouse & NLP SEO Tools**
 * *Context:* B2B E-commerce platform (Let'sGastro)
 * *What I built:* Integrated GA4 and API data into Google BigQuery via Python. Automated ETL pipelines reducing manual reporting by 90%. Developed an NLP-based tool (Python, KeyBERT) for automated generation of keyword synonyms, improving internal search coverage by ~70%.
- []()
+ **[View the NLP Keyword Extraction](https://github.com/Anna-Grid/nlp-keyword-extractor-showcase)**
 
 **3. AI-Chatbot for Regional Tourism**
 [here](https://www.mein-schwarzwald.de/)
