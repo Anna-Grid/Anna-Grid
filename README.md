@@ -60,7 +60,7 @@ Backed by 10+ years of engineering experience in complex system design (Dipl.-In
 
 <table>
   <tr>
-    <td><b>1. Onboarding & Search Funnel</b><br><img src="[assets/onboarding_1.png](Anna-Grid/assets/onboarding_1.png)" width="400"></td>
+    <td><b>1. Onboarding & Search Funnel</b><br><img src="[assets/onboarding_1.png](https://github.com/Anna-Grid/assets/blob/main/onboarding_1.png)" width="400"></td>
     <td><b>2. Conversion & Event Metrics</b><br><img src="[assets/onboarding_2.png](https://github.com/Anna-Grid/assets/blob/main/onboarding_2.png)" width="400"></td>
   </tr>
   <tr>
