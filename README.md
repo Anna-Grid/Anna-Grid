@@ -44,7 +44,7 @@ Backed by 10+ years of engineering experience in complex system design (Dipl.-In
 * *Stack:* Python, Pandas, NumPy, BeautifulSoup, Cloudscraper.
 * *Highlights:* Developed a data analysis script to identify root causes of 404 errors at scale using Google Search Console exports. The tool enriches URLs with validation layers (HTTP status, sitemap presence, product database lookup) to detect recurring structural patterns.
 * **→ Reduced error analysis time by ~50%.**
-* *(Repository coming soon)*
+* ➡️ **[View the 404-Error Analysis Tool](https://github.com/Anna-Grid/404_error_analysis_tool)**
 
 ---
 
