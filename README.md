@@ -1,6 +1,6 @@
 ### Hi there, I'm Anna 👋
 
-**Data Engineer | System Architect | AI Integrator**
+**Data Engineer | AI Integrator**
 
 I have an engineering background (Dipl.-Ing.) with over 10 years of experience in designing complex systems. Transitioning from physical architecture to data architecture, I now specialize in building scalable ETL pipelines, Data Warehouses (GCP/BigQuery), and integrating LLM models into automated workflows. 
 
@@ -28,9 +28,10 @@ My philosophy: Bridging classic system design with modern Data Engineering to bu
 * *What I built:* Integrated GA4 and API data into Google BigQuery via Python. Automated ETL pipelines reducing manual reporting by 90%. Developed an NLP-based tool (Python, KeyBERT) for automated generation of keyword synonyms, improving internal search coverage by ~70%.
 
 **3. AI-Chatbot for Regional Tourism**
+[here](https://www.mein-schwarzwald.de/)
 * *Context:* Cooperation with TU Berlin
 * *What I built:* Aggregated and cleaned databases for a regional tour operator. Optimized data context for ML-model training and implemented multi-level logic rules for fluid user interaction.
 
 #### 📫 Let's Connect
-* **LinkedIn:** [Anna Gridasova](https://www.linkedin.com/in/твоя-ссылка-на-linkedin) *(Insert your actual link here)*
+* **LinkedIn:** [Anna Grid](https://www.linkedin.com/in/anna-grid) *(Insert your actual link here)*
 * **Location:** Berlin, Germany 🇩🇪
