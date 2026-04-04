@@ -21,11 +21,12 @@ My philosophy: Bridging classic system design with modern Data Engineering to bu
 * *Role:* Founder & Tech Lead
 * *Stack:* Python, SQLite, Linux (systemd), OpenAI API, WP-CLI.
 * *What I built:* Designed and deployed a Headless-microservice architecture. Created an automated ETL-like pipeline that aggregates RSS feeds, performs LLM-scoring, transforms data, translates content, and injects it directly into a database via WP-CLI. Implemented an internal Flask-webhook for zero tight-coupling and an AIOps-Watchdog for system monitoring. Reduced manual publication time by ~80%.
-* ➡️ **[View the Architecture Showcase Repository](https://github.com/Anna-Grid/thecoregrid-architecture)**
+ ➡️ **[View the Architecture Showcase Repository](https://github.com/Anna-Grid/thecoregrid-architecture)**
 
 **2. Centralized Marketing Data Warehouse & NLP SEO Tools**
 * *Context:* B2B E-commerce platform (Let'sGastro)
 * *What I built:* Integrated GA4 and API data into Google BigQuery via Python. Automated ETL pipelines reducing manual reporting by 90%. Developed an NLP-based tool (Python, KeyBERT) for automated generation of keyword synonyms, improving internal search coverage by ~70%.
+ []()
 
 **3. AI-Chatbot for Regional Tourism**
 [here](https://www.mein-schwarzwald.de/)
