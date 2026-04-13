@@ -2,18 +2,26 @@
 
 **Data Engineer | Python Developer | Systems Thinking Advocate**
 
-Data Engineer with hands-on experience building ETL pipelines, processing data for analytics (GCP/BigQuery), and developing LLM-driven automated workflows. 
+Data Engineer with hands-on experience building ETL pipelines, processing data for analytics (GCP/BigQuery), and developing LLM-driven automated workflows with caching, structured outputs (JSON), and cost-optimized API usage.
 
-Backed by 10+ years of engineering experience in complex system design (Dipl.-Ing.), I successfully transitioned into Data Engineering, applying strong systems thinking to modern data architectures. My focus is on building stable, scalable, and business-oriented solutions by combining classical engineering principles with modern Python and data tooling.
+Backed by 10+ years of engineering experience in complex system design (Dipl.-Ing.), I successfully transitioned into Data Engineering, applying strong systems thinking to modern data architectures with a focus on modular architecture, reliability, and automation. My focus is on building stable, scalable, and business-oriented solutions by combining classical engineering principles with modern Python and data tooling. Experience building end-to-end automated pipelines (ingestion → scoring → generation → persistence) with LLM integration and containerized deployment.
 
 #### 🛠 Tech Stack
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
+#### 🛠 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Data_Modeling-orange?logo=postgresql&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-BigQuery-4285F4?logo=googlecloud&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Bash_%7C_Systemd-E34F26?logo=linux&logoColor=white)
-![OpenAI](https://img.shields.io/badge/AI-LLM_Integration-412991?logo=openai&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-SpaCy_%7C_KeyBERT-yellow)
-![Data](https://img.shields.io/badge/Data-ETL_%7C_Looker-success)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Processing-150458?logo=pandas&logoColor=white)
+
+![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-Bash_%7C_Cron-E34F26?logo=linux&logoColor=white)
+
+![OpenAI](https://img.shields.io/badge/OpenAI-LLM_Integration-412991?logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/AI-Prompt_Engineering-purple)
+
+![APIs](https://img.shields.io/badge/APIs-REST_%7C_RSS-blue)
+![ETL](https://img.shields.io/badge/Data-ETL_Pipelines-success)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-API-34A853?logo=googlesheets&logoColor=white)
 
 ---
 
@@ -53,6 +61,15 @@ Backed by 10+ years of engineering experience in complex system design (Dipl.-In
 * Visualized critical bottlenecks in the sales funnel (e.g., interaction with internal search vs. checkout drop-offs).
 * **→ Empowered C-level management with real-time, data-driven insights into marketing efficiency and user retention metrics.**
 * *(Note: Screenshots display sanitized mock data to comply with NDA)*
+
+**6. AI Job Agent — Autonomous Application Pipeline (Additional Project)**
+* *Stack:* Python, OpenAI API, Docker, Google Sheets API, Pandas.
+* *Highlights:* Designed and implemented an end-to-end automated pipeline for job search automation (multi-source ingestion via APIs/RSS → LLM-based scoring → dynamic content generation → persistence).
+* Built a modular AI agent with language detection (EN/DE), structured JSON outputs, and template-based document generation (CV + cover letters).
+* Implemented a local caching layer to reduce API costs and avoid redundant processing.
+* Containerized the application with Docker and designed it for scheduled execution (cron-based automation).
+* **→ Demonstrates end-to-end pipeline design, LLM integration, and production-oriented system thinking.**
+* ➡️ **[View the Repository](https://github.com/Job-Agent)**
 
 <details>
 <summary><b>👀 Click to expand: BI Dashboard Preview (Sanitized)</b></summary>
