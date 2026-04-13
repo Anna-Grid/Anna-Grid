@@ -60,16 +60,6 @@ Backed by 10+ years of engineering experience in complex system design (Dipl.-In
 * Visualized critical bottlenecks in the sales funnel (e.g., interaction with internal search vs. checkout drop-offs).
 * **→ Empowered C-level management with real-time, data-driven insights into marketing efficiency and user retention metrics.**
 * *(Note: Screenshots display sanitized mock data to comply with NDA)*
-
-**6. AI Job Agent — Autonomous Application Pipeline (Additional Project)**
-* *Stack:* Python, OpenAI API, Docker, Google Sheets API, Pandas.
-* *Highlights:* Designed and implemented an end-to-end automated pipeline for job search automation (multi-source ingestion via APIs/RSS → LLM-based scoring → dynamic content generation → persistence).
-* Built a modular AI agent with language detection (EN/DE), structured JSON outputs, and template-based document generation (CV + cover letters).
-* Implemented a local caching layer to reduce API costs and avoid redundant processing.
-* Containerized the application with Docker and designed it for scheduled execution (cron-based automation).
-* **→ Demonstrates end-to-end pipeline design, LLM integration, and production-oriented system thinking.**
-* ➡️ **[View the Repository](https://github.com/Job-Agent)**
-
 <details>
 <summary><b>👀 Click to expand: BI Dashboard Preview (Sanitized)</b></summary>
 <br>
@@ -89,6 +79,15 @@ Backed by 10+ years of engineering experience in complex system design (Dipl.-In
 </table>
 
 </details>
+
+**6. AI Job Agent — Autonomous Application Pipeline (Additional Project)**
+* *Stack:* Python, OpenAI API, Docker, Google Sheets API, Pandas.
+* *Highlights:* Designed and implemented an end-to-end automated pipeline for job search automation (multi-source ingestion via APIs/RSS → LLM-based scoring → dynamic content generation → persistence).
+* Built a modular AI agent with language detection (EN/DE), structured JSON outputs, and template-based document generation (CV + cover letters).
+* Implemented a local caching layer to reduce API costs and avoid redundant processing.
+* Containerized the application with Docker and designed it for scheduled execution (cron-based automation).
+* **→ Demonstrates end-to-end pipeline design, LLM integration, and production-oriented system thinking.**
+* ➡️ **[View the Repository](https://github.com/Job-Agent)**
 
 ---
 
