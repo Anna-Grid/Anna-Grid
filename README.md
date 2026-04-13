@@ -7,7 +7,6 @@ Data Engineer with hands-on experience building ETL pipelines, processing data f
 Backed by 10+ years of engineering experience in complex system design (Dipl.-Ing.), I successfully transitioned into Data Engineering, applying strong systems thinking to modern data architectures with a focus on modular architecture, reliability, and automation. My focus is on building stable, scalable, and business-oriented solutions by combining classical engineering principles with modern Python and data tooling. Experience building end-to-end automated pipelines (ingestion → scoring → generation → persistence) with LLM integration and containerized deployment.
 
 #### 🛠 Tech Stack
-#### 🛠 Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Data_Modeling-orange?logo=postgresql&logoColor=white)
